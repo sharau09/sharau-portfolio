@@ -43,11 +43,10 @@ export default function Hero() {
 
             {/* Main Headline */}
             <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl xl:text-7xl font-light text-espresso-950 tracking-tight leading-[1.12] sm:leading-[1.08] break-words">
-              Building{' '}
+              Hi, I'm{' '}
               <span className="italic font-normal text-espresso-800 underline decoration-espresso-300/60 decoration-[1px] underline-offset-8">
-                Intelligent Systems
-              </span>{' '}
-              with Code & Creativity.
+                Sharau.
+              </span>
             </h1>
 
             {/* Introduction Lead */}
