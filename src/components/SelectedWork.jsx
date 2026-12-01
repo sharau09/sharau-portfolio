@@ -22,7 +22,7 @@ export default function SelectedWork() {
             </h2>
           </div>
           <div className="text-[11px] uppercase tracking-[0.2em] text-espresso-700/80 max-w-sm md:text-right">
-            <span>07 REPOSITORIES & PRODUCTION SYSTEMS</span>
+            <span>07 PROJECTS & RESEARCH PROTOTYPES</span>
             <p className="font-serif italic tracking-normal text-xs text-espresso-600 mt-1">
               "Each system engineered with algorithmic intent & deployable code."
             </p>
@@ -70,7 +70,7 @@ export default function SelectedWork() {
                       <div className="pt-3 pb-1 flex items-center justify-between text-[10px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-espresso-600 border-t border-espresso-100 mt-2">
                         <span>OPEN-SOURCE REPOSITORY</span>
                         <span className="font-serif italic tracking-normal text-xs text-espresso-800">
-                          Verified Codebase
+                          Repository Available
                         </span>
                       </div>
                     </div>
