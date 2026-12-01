@@ -22,7 +22,7 @@ export default function SelectedWork() {
             </h2>
           </div>
           <div className="text-[11px] uppercase tracking-[0.2em] text-espresso-700/80 max-w-sm md:text-right">
-            <span>07 PROJECTS & RESEARCH PROTOTYPES</span>
+            <span>08 PROJECTS & RESEARCH PROTOTYPES</span>
             <p className="font-serif italic tracking-normal text-xs text-espresso-600 mt-1">
               "Each system engineered with algorithmic intent & deployable code."
             </p>
