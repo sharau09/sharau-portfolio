@@ -42,8 +42,8 @@ export const portfolioData = {
       description: "Building automated end-to-end ML pipelines, predictive analytics models, feature engineering pipelines, and graph neural networks tuned for measurable accuracy and real-world deployment.",
       capabilities: [
         "End-to-End Pipeline Automation & Cross-Validation",
-        "Predictive Modeling & Regression Analysis (R² = 0.84)",
-        "Multi-Class Classification & Categorization (82% Accuracy)",
+        "Predictive Modeling & Regression Analysis",
+        "Multi-Class Classification & Categorization",
         "Feature Engineering & Hyperparameter Optimization",
         "Graph ML & Relational Topology Analysis (PaySim, NetworkX)"
       ],
@@ -69,7 +69,7 @@ export const portfolioData = {
       subtitle: "Intelligent Workflows & Backend Services",
       description: "Bridging intelligent algorithms into deployable systems. Connecting APIs, webhooks, FastAPI endpoints, and workflow orchestrators like n8n and Power Automate to resolve tasks without friction.",
       capabilities: [
-        "Autonomous Ticket Resolution (60%+ Deflection) & Escalation",
+        "Workflow Automation & Escalation",
         "n8n & Power Automate Workflow Automation",
         "FastAPI & Flask REST Service Architecture",
         "Webhook Trigger & Event Mesh Integration",
@@ -85,17 +85,17 @@ export const portfolioData = {
       figure: "FIG. 01",
       title: "NEXUS AI",
       subtitle: "Autonomous AI Operations & Agentic Intelligence Platform",
-      summary: "An autonomous AI operations platform integrating real-time microservice telemetry, diagnostic RAG over post-mortem knowledge bases, and multi-agent remediation workflows.",
+      summary: "An AIOps project concept exploring anomaly detection, incident analysis, log intelligence, retrieval-augmented generation, and AI-assisted incident workflows.",
       technologies: ["Python", "FastAPI", "RAG", "AI Agents", "LangChain"],
       category: "AIOps & Foundation Agents",
       image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/NEXUS-AI",
       demo: "https://github.com/sharau09/NEXUS-AI",
-      overview: "NEXUS AI provides an autonomous control plane for distributed cloud environments: ingesting telemetry streams, diagnosing anomalous root causes via semantic retrieval, and orchestrating autonomous remediation agents with human oversight.",
+      overview: "NEXUS AI explores an AIOps workflow for analyzing system signals, retrieving relevant operational knowledge, and supporting incident investigation. The repository structure and runnable implementation still need consolidation.",
       architecture: [
-        "FastAPI Microservice Core: High-throughput asynchronous backend streaming operational telemetry.",
-        "Diagnostic RAG Engine: Semantic retrieval querying system documentation, post-mortems, and runbooks.",
-        "Remediation Mesh: Agentic action triggers automating incident triage and routing."
+        "Application layer: organize the project into a runnable backend and clearly defined service modules.",
+        "Incident intelligence: add a tested retrieval pipeline over runbooks and incident documentation.",
+        "Human-approved response: design safe incident routing and remediation steps with explicit approval."
       ],
       metrics: [
         { label: "Core Architecture", value: "FastAPI + RAG" },
@@ -160,10 +160,10 @@ export const portfolioData = {
       image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/mental-health-ai",
       demo: "https://github.com/sharau09/mental-health-ai",
-      overview: "An ethical clinical NLP system built to identify linguistic markers of stress, anxiety, and distress across conversational text, enabling timely supportive intervention.",
+      overview: "An educational prototype that combines text features with sleep and screen-time inputs to classify stress-related risk categories. It is not a clinical assessment or diagnostic tool.",
       architecture: [
-        "Text Preprocessing: TF-IDF vectorization with distress lexicon weighting and sentiment scoring.",
-        "Scikit-learn Classifier: Tuned classification models evaluated for high sensitivity.",
+        "Text preprocessing: TF-IDF vectorization of user-provided text.",
+        "Scikit-learn classifier: logistic regression trained on the included sample dataset.",
         "Streamlit Dashboard: Real-time user interface providing instant stress risk stratification."
       ],
       metrics: [
@@ -177,7 +177,7 @@ export const portfolioData = {
       figure: "FIG. 05",
       title: "AI Pothole Detection System",
       subtitle: "Computer Vision & Deep Learning Road Hazard Detection",
-      summary: "A real-time computer vision system built to detect and classify road hazards and potholes from image and video streams, assisting municipal infrastructure maintenance.",
+      summary: "A YOLO-based Flask prototype that accepts road images and runs pothole detection for visual inspection.",
       technologies: ["Python", "Computer Vision", "OpenCV", "Deep Learning", "PyTorch"],
       category: "Computer Vision",
       image: "https://images.unsplash.com/photo-1515260268569-9271009adfdb?auto=format&fit=crop&w=1200&q=85",
@@ -185,9 +185,9 @@ export const portfolioData = {
       demo: "https://github.com/sharau09/AI-Pothole-Detection-System",
       overview: "Road degradation causes severe vehicular damage and transit accidents. This deep learning system automates road inspection by analyzing video feeds and flagging road damage with spatial coordinates.",
       architecture: [
-        "Vision Preprocessing: OpenCV frame extraction, contrast normalization, and region-of-interest masking.",
-        "Deep Neural Detector: Convolutional architecture trained to accurately segment and classify pothole contours.",
-        "Reporting Pipeline: Automated logging of detected hazards with severity ratings and timestamps."
+        "Image inference: run uploaded road images through the YOLO object-detection model.",
+        "Detection output: return the annotated image produced by the detector.",
+        "Next step: validate severity estimation and location reporting against a labeled road-damage dataset."
       ],
       metrics: [
         { label: "Domain", value: "Computer Vision" },
@@ -200,13 +200,13 @@ export const portfolioData = {
       figure: "FIG. 06",
       title: "Operational Performance Analytics Dashboard",
       subtitle: "KPI Telemetry & Process Efficiency Intelligence",
-      summary: "An enterprise analytics dashboard built to monitor key operational metrics, identify process bottlenecks, and empower decision-makers with real-time interactive business intelligence.",
+      summary: "A Power BI business dashboard using sales data to monitor revenue, profit, customers, orders, regions, products, and monthly trends.",
       technologies: ["Python", "Power BI", "SQL", "DAX", "Data Analytics"],
       category: "Business Intelligence & Analytics",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/Operational-Performance-Analytics-Dashboard",
       demo: "https://github.com/sharau09/Operational-Performance-Analytics-Dashboard",
-      overview: "Provides end-to-end visibility into operational efficiency: synthesizing disparate data streams into unified DAX measures, automated KPI scorecards, and interactive drill-downs.",
+      overview: "Combines Excel data, SQL analysis, Power Query transformations, DAX measures, and interactive Power BI visualizations.",
       architecture: [
         "Data Integration: SQL pipelines harmonizing transactional data across departmental silos.",
         "Analytical Modeling: Custom DAX calculations for throughput, cycle time, and variance.",
@@ -223,7 +223,7 @@ export const portfolioData = {
       figure: "FIG. 07",
       title: "Web Scraping Project",
       subtitle: "Automated Data Extraction & Ingestion Pipeline",
-      summary: "An automated data extraction framework designed to scrape, clean, and structure high-volume web datasets with rate-limiting, proxy rotation, and schema validation.",
+      summary: "A modular Python scraper that collects book information from a public website, cleans the records, performs exploratory analysis, and exports CSV files and visual summaries.",
       technologies: ["Python", "BeautifulSoup", "Selenium", "Requests", "Data Pipeline"],
       category: "Data Engineering",
       image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=85",
@@ -231,9 +231,9 @@ export const portfolioData = {
       demo: "https://github.com/sharau09/Web_Scraping_Project",
       overview: "Web Scraping Project provides automated data collection for analytics pipelines: handling dynamic JavaScript rendering, parsing nested schemas, and formatting raw text into analytical tabular datasets.",
       architecture: [
-        "Extraction Engine: Python Requests and Selenium handling static and dynamic webpage targets.",
-        "Parser Core: BeautifulSoup parsing DOM trees and extracting structured entity records.",
-        "Export Layer: Automated cleaning, validation, and export to CSV/JSON/SQL formats."
+        "Extraction engine: Requests and BeautifulSoup collect book details from the target website.",
+        "Data preparation: Pandas cleans and structures titles, prices, ratings, and availability.",
+        "Analysis and outputs: generate exploratory summaries, CSV files, and a price-distribution chart."
       ],
       metrics: [
         { label: "Tools", value: "BS4 + Selenium" },
