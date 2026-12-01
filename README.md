@@ -9,7 +9,7 @@ A premium editorial luxury-fashion personal portfolio website for **Sharau (AI /
 - **Framework**: React 18 + Vite
 - **Styling**: Tailwind CSS with bespoke luxury tokens & typography
 - **Icons**: Lucide React
-- **Cloud Backend**: Firebase & Cloud Firestore (dual-mode: connects to Firestore when credentials are provided; falls back gracefully to structured local archiving with real-time UI feedback)
+- **Cloud Backend**: Firebase & Cloud Firestore (dual-mode: connects to Firestore when credentials are provided; falls back to browser-only local storage when Firebase is not configured; browser-only submissions are explicitly identified as not delivered)
 - **Deployment Ready**: Netlify (`netlify.toml` and `public/_redirects` configured)
 
 ---
@@ -66,7 +66,7 @@ sharau-portfolio/
    ```bash
    npm run dev
    ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
+   Open the local URL printed by Vite (normally [http://localhost:5173](http://localhost:5173)) in your browser.
 
 3. **Build for production**:
    ```bash
@@ -74,6 +74,10 @@ sharau-portfolio/
    ```
 
 ---
+
+## Contact form delivery
+
+The contact form writes to Cloud Firestore only when valid Firebase environment variables are configured and Firestore rules permit the write. Without Firebase, the form stores a local copy in the visitor's own browser only; that message is **not delivered to Sharau**. The UI now states this clearly and provides the direct email link. Configure Firestore and test a real submission before using the form as a public contact channel.
 
 ## Connecting Firebase (Optional)
 
@@ -107,7 +111,7 @@ The contact form is pre-configured for **Cloud Firestore**.
    ```
 2. Push to your GitHub repository:
    ```bash
-   git remote add origin https://github.com/your-username/sharau-portfolio.git
+   git remote add origin https://github.com/sharau09/sharau-portfolio.git
    git push -u origin main
    ```
 3. In [Netlify](https://app.netlify.com/):
