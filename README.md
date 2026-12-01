@@ -40,9 +40,9 @@ sharau-portfolio/
         ├── Hero.jsx             # Cover spread with professional portrait & VU Pune status
         ├── About.jsx            # 01 — PROFILE (Typography-focused, no decorative photos)
         ├── WhatIDo.jsx          # 02 — FOCUS (Machine Learning, GenAI, AI Automation)
-        ├── SelectedWork.jsx     # 03 — WORK (4 Projects from resume with alternating spreads)
+        ├── SelectedWork.jsx     # 03 — WORK (8 selected projects & research prototypes with alternating spreads)
         ├── ProjectModal.jsx     # Immersive case study drawer with architecture & metrics
-        ├── Skills.jsx           # 04 — SKILLS (6 Categories strictly from resume)
+        ├── Skills.jsx           # 04 — SKILLS (technical categories and tools)
         ├── Experience.jsx       # 05 — CAREER (Cognifyz Technologies ML internship achievements)
         ├── Education.jsx        # 06 — ACADEMIA (VU Pune MCA '27 & MIT-WPU BCA '25)
         ├── Certifications.jsx   # 07 — CREDENTIALS (IBM, Bootcamp, Tata Group via Forage)
