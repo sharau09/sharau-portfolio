@@ -206,11 +206,11 @@ export const portfolioData = {
       image: "https://images.unsplash.com/photo-1515260268569-9271009adfdb?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/AI-Pothole-Detection-System",
       demo: "https://github.com/sharau09/AI-Pothole-Detection-System",
-      overview: "Road degradation causes severe vehicular damage and transit accidents. This deep learning system automates road inspection by analyzing video feeds and flagging road damage with spatial coordinates.",
+      overview: "The current Flask prototype accepts a road image, runs YOLO inference, and displays an annotated detection image with a detected-object count. Severity, GPS and repair-cost workflows are not implemented.",
       architecture: [
-        "Image inference: run uploaded road images through the YOLO object-detection model.",
-        "Detection output: return the annotated image produced by the detector.",
-        "Next step: validate severity estimation and location reporting against a labeled road-damage dataset."
+        "Image inference: run an uploaded image through the committed YOLO model.",
+        "Detection output: return an annotated image and object count for human review.",
+        "Next step: evaluate on a held-out road-damage dataset before adding severity or location claims."
       ],
       metrics: [
         { label: "Domain", value: "Computer Vision" },
@@ -247,20 +247,20 @@ export const portfolioData = {
       title: "Web Scraping Project",
       subtitle: "Automated Data Extraction & Ingestion Pipeline",
       summary: "A modular Python scraper that collects book information from a public website, cleans the records, performs exploratory analysis, and exports CSV files and visual summaries.",
-      technologies: ["Python", "BeautifulSoup", "Selenium", "Requests", "Data Pipeline"],
+      technologies: ["Python", "BeautifulSoup", "Requests", "Pandas", "Data Pipeline"],
       category: "Data Engineering",
       image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/Web_Scraping_Project",
       demo: "https://github.com/sharau09/Web_Scraping_Project",
-      overview: "Web Scraping Project provides automated data collection for analytics pipelines: handling dynamic JavaScript rendering, parsing nested schemas, and formatting raw text into analytical tabular datasets.",
+      overview: "The scraper collects book titles, prices, star ratings and availability from the Books to Scrape demo catalogue, then cleans records and generates a price-distribution chart.",
       architecture: [
-        "Extraction engine: Requests and BeautifulSoup collect book details from the target website.",
-        "Data preparation: Pandas cleans and structures titles, prices, ratings, and availability.",
-        "Analysis and outputs: generate exploratory summaries, CSV files, and a price-distribution chart."
+        "Extraction: Requests and BeautifulSoup parse book cards from Books to Scrape.",
+        "Preparation: Pandas converts titles, GBP prices, star ratings and availability into structured records.",
+        "Analysis: create a summary and price-distribution chart from the collected sample."
       ],
       metrics: [
-        { label: "Tools", value: "BS4 + Selenium" },
-        { label: "Target", value: "Dynamic Web Data" },
+        { label: "Tools", value: "Requests + BS4" },
+        { label: "Target", value: "Books to Scrape" }
         { label: "Repository", value: "sharau09/Web_Scraping" }
       ]
     }
