@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Mail, Github, Linkedin, ArrowUpRight, Copy, Check, Send, Sparkles } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
-import { submitContactInquiry, isFirebaseConfigured } from '../services/firebase';
+import { submitContactInquiry } from '../services/firebase';
 
 export default function Contact({ onNotify }) {
   const { personal } = portfolioData;
@@ -14,6 +14,7 @@ export default function Contact({ onNotify }) {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submissionMode, setSubmissionMode] = useState('');
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -51,11 +52,12 @@ export default function Contact({ onNotify }) {
       const res = await submitContactInquiry(formData);
       setIsSubmitting(false);
       setSubmitted(true);
+      setSubmissionMode(res.mode);
       setFormData({ name: '', email: '', message: '' });
 
       const notice = res.mode === 'firestore'
-        ? 'Your inquiry has been stored directly in Cloud Firestore.'
-        : 'Your message has been archived successfully and Sharau has been notified.';
+        ? 'Inquiry stored in Cloud Firestore. No email notification is configured.'
+        : 'Inquiry saved only in this browser. It has not been delivered to Sharau.';
 
       if (onNotify) onNotify(notice);
     } catch (err) {
@@ -123,7 +125,7 @@ export default function Contact({ onNotify }) {
                 </button>
               </div>
               <p className="text-[11px] text-espresso-600 font-light">
-                Typically responding within 24 business hours.
+                For a message that reaches me, please use the direct email link.
               </p>
             </div>
 
@@ -225,7 +227,9 @@ export default function Contact({ onNotify }) {
                   Message Transmitted Successfully
                 </h4>
                 <p className="text-sm text-espresso-700 font-light max-w-sm mx-auto leading-relaxed">
-                  Thank you for reaching out. Your message has been formally recorded, and I will review your correspondence shortly.
+                  {submissionMode === 'firestore'
+                    ? 'Thank you. Your inquiry was stored in the connected Cloud Firestore project. This form does not currently send an email notification.'
+                    : 'This site is not connected to its cloud contact backend. Your message is saved only in this browser and has NOT been delivered. Please use the direct email link on this page.'}
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
