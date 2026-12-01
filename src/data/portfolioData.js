@@ -108,7 +108,7 @@ export const portfolioData = {
       figure: "FIG. 02",
       title: "AI Enterprise Intelligence Platform",
       subtitle: "Predictive Trends, KPI Explanations & LLM Insights",
-      summary: "Developed an AI-powered business intelligence platform integrating forecasting, anomaly detection, NLP, and LLM-driven insights to predict business trends, explain KPIs, and recommend data-driven actions.",
+      summary: "A Streamlit business-analytics prototype for exploring sample sales, profit, customer, inventory, marketing and employee datasets, with Plotly visuals, downloadable reports and optional Gemini-generated KPI commentary.",
       technologies: ["Python", "SQL", "Power BI", "Machine Learning", "Streamlit"],
       category: "Machine Learning & Analytics",
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
@@ -116,13 +116,13 @@ export const portfolioData = {
       demo: "https://github.com/sharau09/AI_Enterprise_Intelligence_Platform",
       overview: "Developed an AI-powered business intelligence platform integrating forecasting, anomaly detection, NLP, and LLM-driven insights to predict business trends, explain KPIs, and recommend data-driven actions.",
       architecture: [
-        "SQL Data Layer: Scalable relational stores orchestrating multi-attribute business datasets.",
-        "Forecasting & Anomaly Core: Machine learning algorithms detecting behavioral shifts and projecting demand trends.",
-        "Presentation Mesh: Combined Power BI visualizations and Streamlit interfaces delivering executive telemetry."
+        "Data layer: analyze the included CSV sample datasets using Python and Pandas.",
+        "Analytics views: explore KPI summaries and a pre-generated forecast artifact; validate forecast methods before operational use.",
+        "Presentation: Streamlit and Plotly views with CSV, Excel and PDF report exports."
       ],
       metrics: [
-        { label: "Focus", value: "Forecasting & Anomalies" },
-        { label: "Insights", value: "LLM-Driven KPIs" },
+        { label: "Focus", value: "Enterprise KPI Analytics" },
+        { label: "AI", value: "Optional Gemini Commentary" },
         { label: "Repository", value: "sharau09/AI_Enterprise" }
       ]
     },
@@ -131,7 +131,7 @@ export const portfolioData = {
       figure: "FIG. 03",
       title: "GraphShieldAI",
       subtitle: "Graph ML Fraud Detection & Network Risk Scoring",
-      summary: "A PaySim-based fraud analytics prototype with transaction graph construction, customer topology features, Random Forest and XGBoost baselines, GCN and GraphSAGE experiments, fraud-ring analysis, and SHAP explainability.",
+      summary: "A PaySim research prototype combining transaction-network analysis, Random Forest and XGBoost baselines, GCN/GraphSAGE experiments, community analysis and SHAP artifacts. Evaluation requires leakage-aware temporal or entity-disjoint validation.",
       technologies: ["Python", "NetworkX", "PyTorch Geometric", "Graph ML", "Streamlit"],
       category: "Graph Machine Learning",
       image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=85",
@@ -139,9 +139,9 @@ export const portfolioData = {
       demo: "https://github.com/sharau09/GraphShieldAI",
       overview: "GraphShieldAI builds a directed sender-to-recipient transaction graph and combines tabular models with node-level GNN experiments. The PaySim source dataset must be downloaded separately; results are experimental and require leakage-aware validation.",
       architecture: [
-        "Graph Construction: NetworkX dynamic assembler transforming 100K+ PaySim records into relational nodes and edges.",
+        "Graph construction: create sender-recipient transaction relationships and derive topology features from the sampled PaySim data.",
         "Representation Learning: PyTorch Geometric GCN and GraphSAGE node-classification experiments.",
-        "Risk Analysis: topology-derived customer scores, fraud-ring reports, and Streamlit visualizations."
+        "Exploratory analysis: inspect connected communities, graph statistics and model outputs through the dashboard."
       ],
       metrics: [
         { label: "Dataset", value: "PaySim (download required)" },
@@ -177,7 +177,7 @@ export const portfolioData = {
       figure: "FIG. 05",
       title: "Mental Health AI",
       subtitle: "Empathetic Natural Language Stress Classification",
-      summary: "Built an AI-powered risk prediction system using NLP, TF-IDF, Scikit-learn and behavioral data, enabling real-time stress classification through Streamlit.",
+      summary: "An educational Streamlit classifier combining TF-IDF text features with sleep and screen-time inputs using Logistic Regression and a small sample dataset.",
       technologies: ["Python", "NLP", "Scikit-learn", "TF-IDF", "Streamlit"],
       category: "Natural Language Processing",
       image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=85",
@@ -187,11 +187,11 @@ export const portfolioData = {
       architecture: [
         "Text preprocessing: TF-IDF vectorization of user-provided text.",
         "Scikit-learn classifier: logistic regression trained on the included sample dataset.",
-        "Streamlit Dashboard: Real-time user interface providing instant stress risk stratification."
+        "Streamlit interface: explore model outputs from a small sample dataset; predictions are not clinically meaningful."
       ],
       metrics: [
         { label: "Model", value: "Scikit-learn & TF-IDF" },
-        { label: "Latency", value: "Real-time Streamlit" },
+        { label: "Interface", value: "Streamlit Demo" }, 
         { label: "Repository", value: "sharau09/mental-health-ai" }
       ]
     },
@@ -223,22 +223,22 @@ export const portfolioData = {
       figure: "FIG. 07",
       title: "Operational Performance Analytics Dashboard",
       subtitle: "KPI Telemetry & Process Efficiency Intelligence",
-      summary: "A Power BI business dashboard using sales data to monitor revenue, profit, customers, orders, regions, products, and monthly trends.",
+      summary: "A Power BI portfolio report supported by a sales CSV dataset, a dashboard preview image and SQL analysis queries for revenue, profit, regional, monthly and product performance.",
       technologies: ["Python", "Power BI", "SQL", "DAX", "Data Analytics"],
       category: "Business Intelligence & Analytics",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/Operational-Performance-Analytics-Dashboard",
       demo: "https://github.com/sharau09/Operational-Performance-Analytics-Dashboard",
-      overview: "Combines Excel data, SQL analysis, Power Query transformations, DAX measures, and interactive Power BI visualizations.",
+      overview: "Combines a supplied sales dataset, MySQL-style analysis queries, a Power BI report and an exported dashboard preview.",
       architecture: [
-        "Data Integration: SQL pipelines harmonizing transactional data across departmental silos.",
-        "Analytical Modeling: Custom DAX calculations for throughput, cycle time, and variance.",
-        "Power BI Visuals: Interactive executive reports with dynamic filtering and trend projections."
+        "Data input: inspect the supplied sales CSV and load it into a compatible SQL table for the included analysis queries.",
+        "SQL analysis: review revenue, profit, regional sales, monthly trends and product performance.",
+        "Power BI report: explore the committed PBIX file and dashboard preview; verify model measures and relationships in Power BI Desktop."
       ],
       metrics: [
-        { label: "Interface", value: "Power BI + DAX" },
-        { label: "Data Source", value: "Relational SQL" },
-        { label: "Repository", value: "sharau09/Operational-BI" }
+        { label: "Interface", value: "Power BI Report" },
+        { label: "Data Source", value: "CSV + SQL Queries" },
+        { label: "Repository", value: "sharau09/Operational-Performance-Analytics-Dashboard" }
       ]
     },
     {
