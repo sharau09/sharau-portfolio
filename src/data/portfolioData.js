@@ -85,21 +85,21 @@ export const portfolioData = {
       figure: "FIG. 01",
       title: "NEXUS AI",
       subtitle: "Autonomous AI Operations & Agentic Intelligence Platform",
-      summary: "An AIOps project concept exploring anomaly detection, incident analysis, log intelligence, retrieval-augmented generation, and AI-assisted incident workflows.",
+      summary: "A runnable AIOps prototype combining metric anomaly detection, incident-risk scoring, log correlation, a FastAPI API, a Streamlit dashboard, and evidence-assisted investigation.",
       technologies: ["Python", "FastAPI", "RAG", "AI Agents", "LangChain"],
       category: "AIOps & Foundation Agents",
       image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/NEXUS-AI",
       demo: "https://github.com/sharau09/NEXUS-AI",
-      overview: "NEXUS AI explores an AIOps workflow for analyzing system signals, retrieving relevant operational knowledge, and supporting incident investigation. The repository structure and runnable implementation still need consolidation.",
+      overview: "NEXUS AI processes sample telemetry, flags anomalies with Isolation Forest, estimates incident risk, correlates logs, and exposes analysis through FastAPI and Streamlit. Its local Ollama copilot retrieves evidence for advisory investigation. It does not execute infrastructure remediation.",
       architecture: [
-        "Application layer: organize the project into a runnable backend and clearly defined service modules.",
-        "Incident intelligence: add a tested retrieval pipeline over runbooks and incident documentation.",
-        "Human-approved response: design safe incident routing and remediation steps with explicit approval."
+        "FastAPI and Streamlit: expose analysis endpoints and an interactive incident dashboard.",
+        "Detection pipeline: combine Isolation Forest anomaly detection, incident scoring, and log correlation.",
+        "Evidence-assisted copilot: retrieve incident records and use a local Ollama model for advisory investigation; no automated remediation."
       ],
       metrics: [
         { label: "Core Architecture", value: "FastAPI + RAG" },
-        { label: "Automation", value: "Multi-Agent" },
+        { label: "Interface", value: "API + Dashboard" },
         { label: "Repository", value: "sharau09/NEXUS-AI" }
       ]
     },
@@ -131,27 +131,50 @@ export const portfolioData = {
       figure: "FIG. 03",
       title: "GraphShieldAI",
       subtitle: "Graph ML Fraud Detection & Network Risk Scoring",
-      summary: "Built a graph-based fraud detection pipeline using PaySim with 100K+ transactions, generating customer risk scores and detecting suspicious fraud rings through network topology analysis.",
+      summary: "A PaySim-based fraud analytics prototype with transaction graph construction, customer topology features, Random Forest and XGBoost baselines, GCN and GraphSAGE experiments, fraud-ring analysis, and SHAP explainability.",
       technologies: ["Python", "NetworkX", "PyTorch Geometric", "Graph ML", "Streamlit"],
       category: "Graph Machine Learning",
       image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/GraphShieldAI",
       demo: "https://github.com/sharau09/GraphShieldAI",
-      overview: "GraphShieldAI frames financial ledgers as heterogeneous graphs to unmask collusive fraud rings and synthetic identity schemes that evade traditional tabular scoring.",
+      overview: "GraphShieldAI builds a directed sender-to-recipient transaction graph and combines tabular models with node-level GNN experiments. The PaySim source dataset must be downloaded separately; results are experimental and require leakage-aware validation.",
       architecture: [
         "Graph Construction: NetworkX dynamic assembler transforming 100K+ PaySim records into relational nodes and edges.",
-        "Representation Learning: PyTorch Geometric GCN/GAT layers embedding topological context.",
-        "Risk Telemetry: Interactive Streamlit interface computing instant account risk metrics and graph visualizations."
+        "Representation Learning: PyTorch Geometric GCN and GraphSAGE node-classification experiments.",
+        "Risk Analysis: topology-derived customer scores, fraud-ring reports, and Streamlit visualizations."
       ],
       metrics: [
-        { label: "Data Scope", value: "100K+ PaySim Txns" },
+        { label: "Dataset", value: "PaySim (download required)" },
         { label: "Framework", value: "PyTorch Geometric" },
         { label: "Repository", value: "sharau09/GraphShieldAI" }
       ]
     },
     {
-      id: "mental-health-ai",
+      id: "aegis-ai",
       figure: "FIG. 04",
+      title: "AEGIS AI",
+      subtitle: "Predictive Maintenance & Machine Failure Risk",
+      summary: "An educational predictive-maintenance prototype using synthetic industrial sensor data, a class-balanced Random Forest model, FastAPI inference, and a Streamlit dashboard.",
+      technologies: ["Python", "Scikit-learn", "FastAPI", "Streamlit", "Docker"],
+      category: "Predictive Maintenance",
+      image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=85",
+      github: "https://github.com/sharau09/AEGIS-AI",
+      demo: "https://github.com/sharau09/AEGIS-AI",
+      overview: "AEGIS AI generates synthetic machine-sensor readings, validates the dataset, trains and evaluates a Random Forest classifier, and returns a failure-risk estimate with rule-based inspection prompts. The sample labels are synthetic and are not a validated physical failure model.",
+      architecture: [
+        "Data pipeline: generate and validate industrial-style temperature, speed, torque, and tool-wear readings.",
+        "ML inference: train a class-balanced Random Forest and report holdout metrics.",
+        "Application layer: expose predictions through FastAPI and a Streamlit dashboard, with Docker support."
+      ],
+      metrics: [
+        { label: "Model", value: "Random Forest" },
+        { label: "Application", value: "FastAPI + Streamlit" },
+        { label: "Data", value: "Synthetic Sensors" }
+      ]
+    },
+    {
+      id: "mental-health-ai",
+      figure: "FIG. 05",
       title: "Mental Health AI",
       subtitle: "Empathetic Natural Language Stress Classification",
       summary: "Built an AI-powered risk prediction system using NLP, TF-IDF, Scikit-learn and behavioral data, enabling real-time stress classification through Streamlit.",
@@ -174,7 +197,7 @@ export const portfolioData = {
     },
     {
       id: "ai-pothole-detection",
-      figure: "FIG. 05",
+      figure: "FIG. 06",
       title: "AI Pothole Detection System",
       subtitle: "Computer Vision & Deep Learning Road Hazard Detection",
       summary: "A YOLO-based Flask prototype that accepts road images and runs pothole detection for visual inspection.",
@@ -197,7 +220,7 @@ export const portfolioData = {
     },
     {
       id: "operational-performance-analytics",
-      figure: "FIG. 06",
+      figure: "FIG. 07",
       title: "Operational Performance Analytics Dashboard",
       subtitle: "KPI Telemetry & Process Efficiency Intelligence",
       summary: "A Power BI business dashboard using sales data to monitor revenue, profit, customers, orders, regions, products, and monthly trends.",
@@ -220,7 +243,7 @@ export const portfolioData = {
     },
     {
       id: "web-scraping-project",
-      figure: "FIG. 07",
+      figure: "FIG. 08",
       title: "Web Scraping Project",
       subtitle: "Automated Data Extraction & Ingestion Pipeline",
       summary: "A modular Python scraper that collects book information from a public website, cleans the records, performs exploratory analysis, and exports CSV files and visual summaries.",
