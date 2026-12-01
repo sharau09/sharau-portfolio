@@ -260,7 +260,7 @@ export const portfolioData = {
       ],
       metrics: [
         { label: "Tools", value: "Requests + BS4" },
-        { label: "Target", value: "Books to Scrape" }
+        { label: "Target", value: "Books to Scrape" },
         { label: "Repository", value: "sharau09/Web_Scraping" }
       ]
     }
