@@ -48,7 +48,7 @@ export default function ProjectModal({ project, onClose }) {
           {/* Headline & Subtitle */}
           <div>
             <span className="text-[10px] uppercase tracking-[0.25em] text-espresso-500 font-medium">
-              CASE STUDY // PRODUCTION SPECIFICATION
+              PROJECT NOTES // IMPLEMENTATION OVERVIEW
             </span>
             <h3 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-espresso-950 tracking-tight mt-1 mb-3">
               {project.title}
@@ -123,7 +123,7 @@ export default function ProjectModal({ project, onClose }) {
           {project.metrics && (
             <div className="border-t border-espresso-200/70 pt-6">
               <h4 className="text-[11px] uppercase tracking-[0.25em] text-espresso-600 font-semibold mb-4">
-                VERIFIED HIGHLIGHTS & CAPABILITIES
+                PROJECT DETAILS & CAPABILITIES
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 {project.metrics.map((metric, idx) => (
