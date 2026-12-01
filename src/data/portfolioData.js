@@ -84,9 +84,9 @@ export const portfolioData = {
       id: "nexus-ai",
       figure: "FIG. 01",
       title: "NEXUS AI",
-      subtitle: "Autonomous AI Operations & Agentic Intelligence Platform",
+      subtitle: "AIOps Incident Intelligence & Investigation Prototype",
       summary: "A runnable AIOps prototype combining metric anomaly detection, incident-risk scoring, log correlation, a FastAPI API, a Streamlit dashboard, and evidence-assisted investigation.",
-      technologies: ["Python", "FastAPI", "RAG", "AI Agents", "LangChain"],
+      technologies: ["Python", "FastAPI", "TF-IDF Retrieval", "Ollama", "Streamlit"],
       category: "AIOps & Foundation Agents",
       image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
       github: "https://github.com/sharau09/NEXUS-AI",
@@ -98,7 +98,7 @@ export const portfolioData = {
         "Evidence-assisted copilot: retrieve incident records and use a local Ollama model for advisory investigation; no automated remediation."
       ],
       metrics: [
-        { label: "Core Architecture", value: "FastAPI + RAG" },
+        { label: "Retrieval", value: "TF-IDF + Ollama" },
         { label: "Interface", value: "API + Dashboard" },
         { label: "Repository", value: "sharau09/NEXUS-AI" }
       ]
