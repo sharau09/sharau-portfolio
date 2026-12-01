@@ -25,7 +25,7 @@ export const portfolioData = {
     ],
     socials: {
       github: "https://github.com/sharau09",
-      linkedin: "https://www.linkedin.com/in/sharau-jagtap/",
+      linkedin: "https://www.linkedin.com/in/sharau-jagtap-2b1080248",
       email: "sharayujagtapo9@gmail.com",
     },
     images: {
