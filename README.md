@@ -77,7 +77,7 @@ sharau-portfolio/
 
 ## Contact form delivery
 
-The contact form writes to Cloud Firestore only when valid Firebase environment variables are configured and Firestore rules permit the write. Without Firebase, the form stores a local copy in the visitor's own browser only; that message is **not delivered to Sharau**. The UI now states this clearly and provides the direct email link. Configure Firestore and test a real submission before using the form as a public contact channel.
+The contact form writes to Cloud Firestore only when valid Firebase environment variables are configured and Firestore rules permit the write. A create-only rule set is included in `firestore.rules`; publish it to the Firebase project before testing the form. Without Firebase, the form stores a local copy in the visitor's own browser only; that message is **not delivered to Sharau**. The UI now states this clearly and provides the direct email link. Configure Firestore and test a real submission before using the form as a public contact channel.
 
 ## Connecting Firebase (Optional)
 
@@ -97,7 +97,9 @@ The contact form is pre-configured for **Cloud Firestore**.
    VITE_FIREBASE_APP_ID=your_app_id
    ```
 3. Submissions will automatically persist to the `portfolio_inquiries` collection in Firestore.
-4. If you omit credentials, the site automatically saves inquiries to structured local storage with visual toast confirmation.
+4. Publish `firestore.rules` in the Firebase Console (Firestore Database → Rules) or with the Firebase CLI. The rules allow bounded inquiry creation only; visitors cannot read, update, or delete submissions.
+5. Enable Firebase App Check and monitor abuse before making the public form production-facing.
+6. If you omit credentials, the site stores inquiries in the visitor's browser only. Those messages are not delivered to Sharau.
 
 ---
 
